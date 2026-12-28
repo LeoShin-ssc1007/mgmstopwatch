@@ -1,0 +1,6 @@
+{
+  "name": "초 맞추기 — 5초 · 7.77초 · 10초",
+  "description": "이름을 입력하고 5초, 7.77초, 10초를 각각 단 한 번씩만 도전하는 정밀 스톱워치 타이밍 게임과 실시간 랭킹 보드.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
